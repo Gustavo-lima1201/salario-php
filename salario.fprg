@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="salario"/>
+        <attribute name="authors" value="gustavo.cplima"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-03 02:11:33 "/>
+        <attribute name="created" value="Z3VzdGF2by5jcGxpbWE7U0FOMDY3NDQwMVcxMS0xOzIwMjUtMDktMDM7IjAxOjQ3OjI3ICI7MzUxMw=="/>
+        <attribute name="edited" value="Z3VzdGF2by5jcGxpbWE7U0FOMDY3NDQwMVcxMS0xOzIwMjUtMDktMDM7IjAyOjExOjMzICI7MTszNjEw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorhora, numerohora, impostos, salario, valorFinal" type="Real" array="False" size=""/>
+            <output expression="&quot;quanto voc&#234; ganha por hora?&quot;" newline="True"/>
+            <input variable="valorhora"/>
+            <output expression="&quot;quantas horas voc&#234; trabalha por mes?&quot;" newline="True"/>
+            <input variable="numerohora"/>
+            <assign variable="salario" expression="valorhora * numerohora"/>
+            <if expression="salario &gt; 2000">
+                <then>
+                    <assign variable="impostos" expression="salario * 0.05"/>
+                    <assign variable="valorFinal" expression="salario - impostos"/>
+                </then>
+                <else>
+                    <assign variable="valorFinal" expression="salario"/>
+                </else>
+            </if>
+            <output expression="&quot;Seu sal&#225;rio &#233; de: &quot; &amp;valorFinal" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

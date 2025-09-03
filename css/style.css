@@ -1,0 +1,141 @@
+/* Arley eu usei o chat para fazer o css, pois como n é o foco e eu queria ter tempo de fazer as outras atividade eu acabei usando o chat. */
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+.container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+
+.input-container {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #4facfe;
+    outline: none;
+    box-shadow: 0 0 8px rgba(79, 172, 254, 0.4);
+}
+
+
+input[type="submit"] {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    width: 100%;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+}
+
+
+/* ======== Resultado ======== */
+#resultado {
+    margin-top: 25px;
+    padding: 25px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 16px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeIn 0.7s ease-in-out;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* efeito de brilho suave no fundo */
+/* ======== Resultado ======== */
+#resultado {
+    margin-top: 25px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 16px;
+    
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 0.7s ease-in-out;
+    color: #333;
+}
+
+#resultado p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Ícone discreto antes do texto */
+#resultado p::before {
+    content: "💰";
+    font-size: 1.6rem;
+}
+
+
+/* animação brilho */
+@keyframes shine {
+    from { transform: rotate(25deg) translateX(-100%); }
+    to   { transform: rotate(25deg) translateX(100%); }
+}
